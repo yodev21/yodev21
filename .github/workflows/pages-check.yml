@@ -135,8 +135,10 @@ jobs:
           hero = home.split('class="hero"', 1)[1].split('</section>', 1)[0]
           assert hero.count('class="hero-social"') == 1
           assert hero.count('<a ') == 4
-          for profile in ('https://github.com/yodev21', 'https://youtrust.jp/users/yodev21', 'https://www.wantedly.com/users/62400896', 'https://www.linkedin.com/in/yodev21'):
+          for profile in ('https://github.com/yodev21', 'https://qiita.com/yokku21', 'https://x.com/yodev21', 'https://www.linkedin.com/in/yodev21'):
               assert profile in hero
+          for profile in ('https://youtrust.jp/users/yodev21', 'https://www.wantedly.com/users/62400896', 'https://lapras.com/public/CZQQR6J'):
+              assert profile not in hero, profile
           assert '"@type": "ProfilePage"' in home
           assert '"@type": "Person"' in home
           assert '"@id": "https://yodev21.github.io/yodev21/#person"' in home

@@ -47,7 +47,7 @@ Outside work, I have designed, built, and operated a novel and reading community
   <h3>AI Agent Proof of Concept</h3>
   <p><strong>Tech Lead · Python / Azure</strong></p>
   <p>Leading the design and validation of an AI agent, from shaping requirements to implementation with real operational use in mind.</p>
-  <h3>Business Matching SaaS Launch</h3>
+  <h3>Business Matching Web Platform Launch</h3>
   <p><strong>Tech Lead · Google Cloud / Cloudflare / Vertex AI / Go / Next.js</strong></p>
   <p>Leading across requirement discovery, cloud and application architecture, product development, and the operating model for launch.</p>
   <h3>Novel &amp; Reading Service Re-architecture</h3>
