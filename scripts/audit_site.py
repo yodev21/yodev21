@@ -8,6 +8,7 @@ from urllib.parse import unquote, urljoin, urlparse
 
 
 ALLOWED_RUNTIME_ORIGINS = {"https://static.cloudflareinsights.com"}
+NON_EXECUTABLE_SCRIPT_TYPES = {"application/ld+json"}
 SITE_ORIGIN = "https://yodev21.github.io"
 SITE_BASE_PATH = "/yodev21"
 
@@ -94,6 +95,15 @@ def audit(build_dir):
             "form-action 'none'",
         ):
             assert directive in csp[0], f"{path}: CSP missing {directive}"
+        directives = {
+            part.split()[0]: part.split()[1:]
+            for part in (item.strip() for item in csp[0].split(";"))
+            if part
+        }
+        script_sources = directives.get("script-src", [])
+        assert script_sources, f"{path}: CSP missing script-src"
+        for unsafe in ("'unsafe-inline'", "'unsafe-eval'", "*", "data:", "http:", "https:"):
+            assert unsafe not in script_sources, f"{path}: script-src must not allow {unsafe}"
 
         referrer = [m.get("content") for m in page.meta if m.get("name") == "referrer"]
         assert referrer == ["strict-origin-when-cross-origin"], f"{path}: invalid Referrer Policy"
@@ -107,6 +117,8 @@ def audit(build_dir):
             src = script.get("src")
             if src and origin(src):
                 assert origin(src) in ALLOWED_RUNTIME_ORIGINS, f"{path}: unapproved script origin {origin(src)}"
+            if not src:
+                assert script.get("type") in NON_EXECUTABLE_SCRIPT_TYPES, f"{path}: inline executable script is not allowed"
 
         for link in page.links:
             rel = link.get("rel", "").split()
