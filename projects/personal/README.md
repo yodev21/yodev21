@@ -25,5 +25,5 @@
   <div><dt>IaC・CI/CD</dt><dd>Terraform / GitHub Actions</dd></div>
   <div><dt>データベース</dt><dd>PostgreSQL / MySQL</dd></div>
   <div><dt>可観測性・分析</dt><dd>OpenTelemetry / Cloud Logging / Cloud Trace / BigQuery</dd></div>
-  <div><dt>その他</dt><dd>PWA / Firebase Cloud Messaging / Stripe / Amazon SES</dd></div>
+  <div><dt>その他</dt><dd>PWA / Firebase Cloud Messaging / Amazon SES</dd></div>
 </dl>

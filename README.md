@@ -47,7 +47,7 @@
   <h3>AIエージェント構築PoC</h3>
   <p><strong>Tech Lead · Python / Azure</strong></p>
   <p>AIエージェントの設計と検証をリード。技術検証だけで終わらせず、業務での利用を見据えた要件整理と実装を推進しています。</p>
-  <h3>ビジネスマッチングSaaSの立ち上げ</h3>
+  <h3>ビジネスマッチングWebプラットフォームの立ち上げ</h3>
   <p><strong>Tech Lead · Google Cloud / Cloudflare / Vertex AI / Go / Next.js</strong></p>
   <p>要求整理、クラウド・アプリケーション設計、開発から運用体制の構築までを横断してリードしています。</p>
   <h3>小説・朗読投稿サービスのリアーキテクチャ</h3>
