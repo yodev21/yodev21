@@ -7,11 +7,10 @@ lang: ja
 locale: ja_JP
 cloudflare_web_analytics_site_id: 282bea37e8344754aae7cfeaa2033596
 contact_email: yodev21.business@gmail.com
-profile_last_modified: 2026-10-29
+profile_last_modified: 2026-12-31
 theme: jekyll-theme-primer
 plugins:
   - jekyll-seo-tag
-  - jekyll-sitemap
   - jekyll-relative-links
 social:
   name: 田中遥介
@@ -70,34 +69,6 @@ defaults:
           url: /
         - name: 使用技術
   - scope:
-      path: EXPERIENCE.md
-    values:
-      title: これまでの業務経験
-      search_title: これまでの業務経験
-      description: 田中遥介が担当した業務、役割、主な技術を、公開可能な範囲で時系列にまとめています。
-      alternates:
-        ja: /EXPERIENCE.html
-        en: /EXPERIENCE.en.html
-      breadcrumbs:
-        - name: ホーム
-          url: /
-        - name: 業務経験
-  - scope:
-      path: EXPERIENCE.en.md
-    values:
-      title: Professional Experience
-      search_title: Professional Experience
-      description: A chronological summary of Yosuke Tanaka's professional work, roles, and principal technologies.
-      lang: en
-      locale: en_US
-      alternates:
-        ja: /EXPERIENCE.html
-        en: /EXPERIENCE.en.html
-      breadcrumbs:
-        - name: Home
-          url: /README.en.html
-        - name: Professional Experience
-  - scope:
       path: TECHNOLOGIES.en.md
     values:
       title: Technologies Used
@@ -145,7 +116,7 @@ defaults:
     values:
       title: 個人開発
       search_title: 個人開発
-      description: 2022年から運営中の小説・朗読投稿サービス「聴くっしょ！」の開発・運用とリアーキテクチャの記録です。
+      description: 2022年から運営中の小説・朗読投稿サービス「聴くっしょ！」の開発・運用、リアーキテクチャ、セキュリティの記録です。
       image: /assets/images/projects/kikusyo-card.webp
       breadcrumbs:
         - name: ホーム
@@ -177,3 +148,16 @@ defaults:
         - name: 個人開発
           url: /projects/personal/
         - name: リアーキテクチャ
+  - scope:
+      path: projects/personal/03_小説朗読投稿サービス_セキュリティ.md
+    values:
+      title: 小説・朗読投稿サービスのセキュリティ
+      search_title: 小説・朗読投稿サービスのセキュリティ
+      description: 「聴くっしょ！」で、構築時から組み込んだ対策と、運用後にアクセスログをもとに段階的に強化した内容の記録です。
+      image: /assets/images/projects/kikusyo-card.webp
+      breadcrumbs:
+        - name: ホーム
+          url: /
+        - name: 個人開発
+          url: /projects/personal/
+        - name: セキュリティ

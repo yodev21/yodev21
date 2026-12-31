@@ -5,6 +5,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
     <meta name="theme-color" content="#f7f8f6">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; script-src-attr 'none'; connect-src 'self' https://cloudflareinsights.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; style-src-attr 'none'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'; worker-src 'none'; upgrade-insecure-requests">
@@ -211,7 +212,6 @@
           <nav class="site-footer__nav" aria-label="{% if page.lang == 'en' %}Footer navigation{% else %}フッターナビゲーション{% endif %}">
             <a href="{% if page.lang == 'en' %}{{ '/README.en.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Home{% else %}ホーム{% endif %}</a>
             <a href="{{ '/projects/personal/' | relative_url }}">{% if page.lang == 'en' %}Personal project{% else %}個人開発{% endif %}</a>
-            <a href="{% if page.lang == 'en' %}{{ '/EXPERIENCE.en.html' | relative_url }}{% else %}{{ '/EXPERIENCE.html' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Experience{% else %}業務経験{% endif %}</a>
             <a href="{% if page.lang == 'en' %}{{ '/TECHNOLOGIES.en.html' | relative_url }}{% else %}{{ '/TECHNOLOGIES.html' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Technologies{% else %}使用技術{% endif %}</a>
             <a href="{% if page.lang == 'en' %}{{ '/PRIVACY.en.html' | relative_url }}{% else %}{{ '/PRIVACY.html' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Privacy{% else %}プライバシー{% endif %}</a>
           </nav>

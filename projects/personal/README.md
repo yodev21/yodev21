@@ -13,13 +13,14 @@
 
 | # | 案件名 | 期間 | 役割 | 主要技術 |
 |---|--------|------|------|----------|
+| 03 | [セキュリティ](03_小説朗読投稿サービス_セキュリティ.md) | 2026年3月〜継続中 | 方針決定 / 設計 / 実装 / インフラ / ログ分析 | Cloudflare, Google Cloud, Terraform, GitHub Actions |
 | 02 | [現行システムへのリアーキテクチャ](02_小説朗読投稿サービス_移行.md) | 2026年3月〜2026年4月 | 設計 / 開発 / インフラ / AI支援による開発 | Go, Next.js, Google Cloud, Terraform |
 | 01 | [旧システムの開発・運用](01_小説朗読投稿サービス.md) | 2022年4月〜2026年3月 | 企画 / 設計 / 開発 / 運用 | Ruby on Rails, AWS Lightsail, MySQL |
 
 ## 使用技術の概要
 
 <dl class="stack-summary">
-  <div><dt>クラウド</dt><dd>Google Cloud（Cloud Run / Cloud SQL / Cloud Storage / BigQuery / Vertex AI）、AWS Lightsail</dd></div>
+  <div><dt>クラウド</dt><dd>Google Cloud（Cloud Run / Cloud SQL / Cloud Storage / BigQuery）、Cloudflare、AWS Lightsail</dd></div>
   <div><dt>言語</dt><dd>Go / Ruby / TypeScript</dd></div>
   <div><dt>フレームワーク</dt><dd>Gin / Next.js / Rails</dd></div>
   <div><dt>IaC・CI/CD</dt><dd>Terraform / GitHub Actions</dd></div>
