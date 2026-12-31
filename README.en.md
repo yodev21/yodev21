@@ -26,7 +26,7 @@ Outside work, I have designed, built, and operated a novel and reading community
   <section>
     <span class="section-number">03</span>
     <h3>Increase team velocity</h3>
-    <p>I combine AI-assisted implementation and review with analytics, observability, and delivery foundations so designers and growing engineers can contribute.</p>
+    <p>I combine AI-assisted implementation and review with analytics, observability, and delivery foundations so people of any role or experience level can contribute.</p>
   </section>
 </div>
 
@@ -46,7 +46,7 @@ Outside work, I have designed, built, and operated a novel and reading community
 <div class="selected-work-list">
   <h3>AI Agent and Web Service Development</h3>
   <p><strong>Tech Lead · AWS / Azure / Google Cloud / Terraform / Python / Go / Next.js</strong></p>
-  <p>In my day job, I am the tech lead on an AI agent proof of concept and a web service launch. I work from requirements through implementation, and also set up the operating model for the web service. Earlier work includes a SaaS platform, a data analytics platform, and an AI search proof of concept.</p>
+  <p>At work, I am the tech lead on an AI agent proof of concept and a web service launch. I work from requirements through implementation, and also set up the operating model for the web service. Earlier work includes a SaaS platform, a data analytics platform, and an AI search proof of concept.</p>
   <h3>Novel &amp; Reading Service Re-architecture</h3>
   <p><strong>Personal Product · Go / Next.js / Google Cloud / Terraform</strong></p>
   <p>Redesigned a Rails service that temporarily recorded roughly 14,000 page views in one month, using four years of operating experience to migrate it with AI-assisted engineering, quality controls, analytics, and observability while keeping it live.</p>
@@ -63,7 +63,7 @@ Outside work, I have designed, built, and operated a novel and reading community
 
 ### Go far, together
 
-I focus on making the reasoning behind technical decisions visible so teams can act independently. While remaining hands-on, I bring designers and growing engineers into the process and close the gaps between requirements, architecture, and operations.
+I focus on making the reasoning behind technical decisions visible so teams can act independently. While remaining hands-on, I work alongside designers and engineers and close the gaps between requirements, architecture, and operations.
 
 I use AI for implementation and research, but I do not accept its output as-is. I take responsibility for checking whether it serves the goal and for validating the code, tests, security, and production operation.
 
