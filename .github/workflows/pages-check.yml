@@ -57,8 +57,6 @@ jobs:
               ('README.en.html', 'en', '/README.en.html', '/'),
               ('TECHNOLOGIES.html', 'ja', '/TECHNOLOGIES.html', '/TECHNOLOGIES.en.html'),
               ('TECHNOLOGIES.en.html', 'en', '/TECHNOLOGIES.en.html', '/TECHNOLOGIES.html'),
-              ('EXPERIENCE.html', 'ja', '/EXPERIENCE.html', '/EXPERIENCE.en.html'),
-              ('EXPERIENCE.en.html', 'en', '/EXPERIENCE.en.html', '/EXPERIENCE.html'),
               ('PRIVACY.html', 'ja', '/PRIVACY.html', '/PRIVACY.en.html'),
               ('PRIVACY.en.html', 'en', '/PRIVACY.en.html', '/PRIVACY.html'),
           ]
@@ -74,10 +72,11 @@ jobs:
               default_path = path if lang == 'ja' else alternate
               assert any(x.get('rel') == 'alternate' and x.get('hreflang') == 'x-default' and x.get('href') == base + default_path for x in head.links), filename
               assert '<title>' in html and '田中遥介' in html, filename
-              assert 'noindex' not in html, filename
               assert 'https://static.cloudflareinsights.com/beacon.min.js' in html, filename
               assert 'data-cf-beacon' in html, filename
-          assert Path('_site/sitemap.xml').exists()
+          for rendered_page in Path('_site').rglob('*.html'):
+              assert Head(rendered_page.read_text()).meta.get('robots') == 'noindex', rendered_page
+          assert not Path('_site/sitemap.xml').exists()
           assert Path('_site/search.json').exists()
           assert Path('_site/assets/js/search.js').exists()
           assert Path('_site/assets/js/contact.js').exists()
@@ -88,35 +87,17 @@ jobs:
           search_index = Path('_site/search.json').read_text()
           assert '田中遥介 — プロフィール' in search_index
           assert 'Technologies Used' in search_index
-          assert 'Professional Experience' in search_index
-          sitemap = Path('_site/sitemap.xml').read_text()
-          expected_sitemap_urls = [
-              base + '/',
-              base + '/README.en.html',
-              base + '/EXPERIENCE.html',
-              base + '/EXPERIENCE.en.html',
-              base + '/TECHNOLOGIES.html',
-              base + '/TECHNOLOGIES.en.html',
-              base + '/PRIVACY.html',
-              base + '/PRIVACY.en.html',
-              base + '/projects/personal/',
-              base + '/projects/personal/01_%E5%B0%8F%E8%AA%AC%E6%9C%97%E8%AA%AD%E6%8A%95%E7%A8%BF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9.html',
-              base + '/projects/personal/02_%E5%B0%8F%E8%AA%AC%E6%9C%97%E8%AA%AD%E6%8A%95%E7%A8%BF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9_%E7%A7%BB%E8%A1%8C.html',
-          ]
-          for url in expected_sitemap_urls:
-              assert '<loc>' + url + '</loc>' in sitemap, url
-          assert sitemap.count('<url>') == len(expected_sitemap_urls)
-          assert 'Sitemap: ' + base + '/sitemap.xml' in Path('_site/robots.txt').read_text()
+          robots = Path('_site/robots.txt').read_text()
+          assert 'Disallow' not in robots and 'Sitemap' not in robots
           breadcrumb_pages = {
               'TECHNOLOGIES.html': 2,
               'TECHNOLOGIES.en.html': 2,
-              'EXPERIENCE.html': 2,
-              'EXPERIENCE.en.html': 2,
               'PRIVACY.html': 2,
               'PRIVACY.en.html': 2,
               'projects/personal/index.html': 2,
               'projects/personal/01_小説朗読投稿サービス.html': 3,
               'projects/personal/02_小説朗読投稿サービス_移行.html': 3,
+              'projects/personal/03_小説朗読投稿サービス_セキュリティ.html': 3,
           }
           for filename, count in breadcrumb_pages.items():
               rendered = Path('_site', filename).read_text()
@@ -142,7 +123,7 @@ jobs:
           assert '"@type": "ProfilePage"' in home
           assert '"@type": "Person"' in home
           assert '"@id": "https://yodev21.github.io/yodev21/#person"' in home
-          assert '"dateModified": "2026-10-29"' in home
+          assert '"dateModified": "2026-12-31"' in home
           assert '"subjectOf"' in home
           assert '"sameAs"' in home
           assert 'property="og:image"' in home
@@ -183,12 +164,8 @@ jobs:
               assert 'class="experience-details"' not in rendered_home
               current_cloud = rendered_home.split('<strong>Cloud Native</strong>', 1)[1].split('</tr>', 1)[0]
               assert 'Kubernetes' not in current_cloud
-          assert '/yodev21/EXPERIENCE.html' in home
-          assert '/yodev21/EXPERIENCE.en.html' in home_en
-          for experience_page in ('EXPERIENCE.html', 'EXPERIENCE.en.html'):
-              experience = Path('_site', experience_page).read_text()
-              assert '<table>' in experience
-              assert experience.count('<tr>') == 10
+          assert not list(Path('_site').glob('EXPERIENCE*'))
+          assert 'EXPERIENCE' not in home and 'EXPERIENCE' not in home_en
           assert 'class="capability-grid"' in home
           assert 'id="current-technologies"' in home
           assert 'id="current-technologies"' in home_en
@@ -210,6 +187,7 @@ jobs:
           assert '<dt>クラウド</dt>' in personal
           assert '<h1' in Path('_site/projects/personal/01_小説朗読投稿サービス.html').read_text()
           assert '<h1' in Path('_site/projects/personal/02_小説朗読投稿サービス_移行.html').read_text()
+          assert '<h1' in Path('_site/projects/personal/03_小説朗読投稿サービス_セキュリティ.html').read_text()
           assert 'ページ下部の連絡先をご利用ください。' in Path('_site/PRIVACY.html').read_text()
           assert 'contact options in the page footer' in Path('_site/PRIVACY.en.html').read_text()
           architecture = Path('_site/projects/personal/02_小説朗読投稿サービス_移行.html').read_text()

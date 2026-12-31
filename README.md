@@ -44,20 +44,20 @@
 <h2 id="selected-work">主な実績</h2>
 
 <div class="selected-work-list">
-  <h3>AIエージェント構築PoC</h3>
-  <p><strong>Tech Lead · Python / Azure</strong></p>
-  <p>AIエージェントの設計と検証をリード。技術検証だけで終わらせず、業務での利用を見据えた要件整理と実装を推進しています。</p>
-  <h3>ビジネスマッチングWebプラットフォームの立ち上げ</h3>
-  <p><strong>Tech Lead · Google Cloud / Cloudflare / Vertex AI / Go / Next.js</strong></p>
-  <p>要求整理、クラウド・アプリケーション設計、開発から運用体制の構築までを横断してリードしています。</p>
+  <h3>AIエージェントとWebサービスの開発</h3>
+  <p><strong>Tech Lead · AWS / Azure / Google Cloud / Terraform / Python / Go / Next.js</strong></p>
+  <p>本業では、AIエージェントのPoCとWebサービスの立ち上げでテックリードをしています。要件の整理から実装まで担当し、Webサービスでは運用体制づくりも受け持っています。これまでにSaaSの基盤、データ分析基盤、AI検索のPoCにも携わりました。</p>
   <h3>小説・朗読投稿サービスのリアーキテクチャ</h3>
-  <p><strong>Personal Product · Go / Next.js / Google Cloud / Terraform</strong></p>
+  <p><strong>個人開発 · Go / Next.js / Google Cloud / Terraform</strong></p>
   <p>一時的に月間約14,000PVを記録したRailsサービスを、4年間の運用経験をもとに再設計。AIを活用した開発・品質管理と、分析・可観測性を含む運用基盤へ移行し、現在も運営しています。</p>
+  <h3>小説・朗読投稿サービスのセキュリティ</h3>
+  <p><strong>個人開発 · Cloudflare / distroless / Trivy / BigQuery</strong></p>
+  <p>AIで攻撃も速くなることを前提に、構築時から攻撃を想定したテスト、脆弱性検査、distrolessコンテナ、鍵を置かないデプロイを組み込みました。運用後はアクセスログを定期的に確認し、WAF、認証、権限を段階的に強化しています。</p>
 </div>
 
-[個人開発の詳細を見る →](projects/personal/)
+[セキュリティの取り組みを見る →](projects/personal/03_小説朗読投稿サービス_セキュリティ.md)
 
-[これまでの業務経験を見る →](EXPERIENCE.md)
+[個人開発の詳細を見る →](projects/personal/)
 
 ## チームでの進め方
 

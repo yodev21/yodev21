@@ -44,20 +44,20 @@ Outside work, I have designed, built, and operated a novel and reading community
 <h2 id="selected-work">Selected Work</h2>
 
 <div class="selected-work-list">
-  <h3>AI Agent Proof of Concept</h3>
-  <p><strong>Tech Lead · Python / Azure</strong></p>
-  <p>Leading the design and validation of an AI agent, from shaping requirements to implementation with real operational use in mind.</p>
-  <h3>Business Matching Web Platform Launch</h3>
-  <p><strong>Tech Lead · Google Cloud / Cloudflare / Vertex AI / Go / Next.js</strong></p>
-  <p>Leading across requirement discovery, cloud and application architecture, product development, and the operating model for launch.</p>
+  <h3>AI Agent and Web Service Development</h3>
+  <p><strong>Tech Lead · AWS / Azure / Google Cloud / Terraform / Python / Go / Next.js</strong></p>
+  <p>In my day job, I am the tech lead on an AI agent proof of concept and a web service launch. I work from requirements through implementation, and also set up the operating model for the web service. Earlier work includes a SaaS platform, a data analytics platform, and an AI search proof of concept.</p>
   <h3>Novel &amp; Reading Service Re-architecture</h3>
   <p><strong>Personal Product · Go / Next.js / Google Cloud / Terraform</strong></p>
   <p>Redesigned a Rails service that temporarily recorded roughly 14,000 page views in one month, using four years of operating experience to migrate it with AI-assisted engineering, quality controls, analytics, and observability while keeping it live.</p>
+  <h3>Novel &amp; Reading Service Security</h3>
+  <p><strong>Personal Product · Cloudflare / distroless / Trivy / BigQuery</strong></p>
+  <p>Assuming AI speeds up attacks too, I built in attack-focused tests, vulnerability checks, distroless containers, and keyless deployment from the start. In operation, I review the access logs regularly and strengthen the WAF, authentication, and permissions in stages.</p>
 </div>
 
-[View the personal project →](projects/personal/)
+[View the security work (Japanese) →](projects/personal/03_小説朗読投稿サービス_セキュリティ.md)
 
-[View professional experience →](EXPERIENCE.en.md)
+[View the personal project →](projects/personal/)
 
 ## Leadership
 
