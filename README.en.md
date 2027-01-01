@@ -24,7 +24,7 @@ A site for novels and readings. Voice actors and narrators request permission to
 
 <dl class="spec">
   <div><dt>Period</dt><dd>April 2022 –</dd></div>
-  <div><dt>Team</dt><dd>2 people (planning, development and infrastructure)</dd></div>
+  <div><dt>Team</dt><dd>Personal project</dd></div>
   <div><dt>Stack</dt><dd>Go / Next.js / PostgreSQL / Google Cloud / Cloudflare / Terraform</dd></div>
   <div><dt>Content</dt><dd>About 640 novels and 430 readings</dd></div>
 </dl>

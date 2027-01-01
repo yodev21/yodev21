@@ -24,7 +24,7 @@
 
 <dl class="spec">
   <div><dt>期間</dt><dd>2022年4月〜</dd></div>
-  <div><dt>体制</dt><dd>2名（企画・開発・インフラを担当）</dd></div>
+  <div><dt>体制</dt><dd>個人開発</dd></div>
   <div><dt>技術</dt><dd>Go / Next.js / PostgreSQL / Google Cloud / Cloudflare / Terraform</dd></div>
   <div><dt>規模</dt><dd>小説 約640作品、朗読 約430作品</dd></div>
 </dl>
