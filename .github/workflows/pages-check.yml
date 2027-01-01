@@ -19,6 +19,11 @@ jobs:
         run: |
           node --check assets/js/search.js
           node --check assets/js/contact.js
+      - name: Check Japanese writing
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run lint
+          rm -rf node_modules
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1
         with:
@@ -95,6 +100,7 @@ jobs:
               'PRIVACY.html': 2,
               'PRIVACY.en.html': 2,
               'projects/personal/index.html': 2,
+              'projects/personal/00_SSGL.html': 3,
               'projects/personal/01_小説朗読投稿サービス.html': 3,
               'projects/personal/02_小説朗読投稿サービス_移行.html': 3,
               'projects/personal/03_小説朗読投稿サービス_セキュリティ.html': 3,
@@ -123,7 +129,7 @@ jobs:
           assert '"@type": "ProfilePage"' in home
           assert '"@type": "Person"' in home
           assert '"@id": "https://yodev21.github.io/yodev21/#person"' in home
-          assert '"dateModified": "2026-12-31"' in home
+          assert '"dateModified": "2027-01-01"' in home
           assert '"subjectOf"' in home
           assert '"sameAs"' in home
           assert 'property="og:image"' in home
@@ -148,34 +154,22 @@ jobs:
               assert 'mailto:yodev21.business@gmail.com' in rendered_home
           assert 'href="/yodev21/#contact"' not in home
           assert 'href="/yodev21/README.en.html#contact"' not in home_en
-          assert '何かありましたら、以下の連絡先からお気軽にどうぞ。' in home
-          assert 'メールは週に1回程度の確認になることがあります。' in home
-          assert 'If you’d like to get in touch' in home_en
+          assert 'ご連絡は以下からお願いします。' in home
+          assert 'メールの確認は週に1回程度のため、' in home
+          assert 'You can reach me here.' in home_en
           assert 'I usually check email about once a week' in home_en
           assert '>プライバシー</a>' in home
           assert '>Privacy</a>' in home_en
-          assert 'class="article-grid"' in home
-          assert home.count('class="article-card"') == 4
-          assert home.count('class="article-card__media"') == 4
-          for image in ('team-interview.svg', 'cloud-interview.svg', 'workplace-interview.svg', 'portfolio-interview.svg'):
-              assert Path('_site/assets/images/articles', image).exists(), image
-              assert 'assets/images/articles/' + image in home
+          assert home.count('class="article-list"') == 2
           for rendered_home in (home, home_en):
               assert 'class="experience-details"' not in rendered_home
-              current_cloud = rendered_home.split('<strong>Cloud Native</strong>', 1)[1].split('</tr>', 1)[0]
-              assert 'Kubernetes' not in current_cloud
           assert not list(Path('_site').glob('EXPERIENCE*'))
           assert 'EXPERIENCE' not in home and 'EXPERIENCE' not in home_en
-          assert 'id="current-technologies"' in home
-          assert 'id="current-technologies"' in home_en
           technologies = Path('_site/TECHNOLOGIES.html').read_text()
           technologies_en = Path('_site/TECHNOLOGIES.en.html').read_text()
-          assert 'href="/yodev21/#current-technologies"' in technologies
-          assert 'href="/yodev21/README.en.html#current-technologies"' in technologies_en
           assert technologies.count('<table>') == 1
           assert technologies_en.count('<table>') == 1
           assert 'id="selected-work"' in home
-          assert 'class="selected-work-list"' in home
           personal = Path('_site/projects/personal/index.html').read_text()
           assert 'class="stack-summary"' in personal
           assert 'class="product-card"' in personal
@@ -190,9 +184,9 @@ jobs:
           assert 'ページ下部の連絡先をご利用ください。' in Path('_site/PRIVACY.html').read_text()
           assert 'contact options in the page footer' in Path('_site/PRIVACY.en.html').read_text()
           architecture = Path('_site/projects/personal/02_小説朗読投稿サービス_移行.html').read_text()
-          assert architecture.count('class="architecture-diagram"') == 3
+          assert architecture.count('class="architecture-diagram"') == 4
           assert 'language-mermaid' not in architecture
-          for diagram in ('before.svg', 'runtime.svg', 'delivery.svg'):
+          for diagram in ('before.svg', 'delivery-before.svg', 'runtime.svg', 'delivery.svg'):
               assert Path('_site/assets/images/architecture', diagram).exists(), diagram
               assert 'assets/images/architecture/' + diagram in architecture
           css = Path('_site/assets/css/style.css').read_text()

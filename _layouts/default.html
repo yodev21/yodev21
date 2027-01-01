@@ -57,6 +57,7 @@
     <link rel="alternate" hreflang="x-default" href="{{ page.alternates.ja | absolute_url }}">
     {% endif %}
     <link rel="icon" href="{{ '/assets/icons/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ '/assets/fonts/zen-kaku-gothic-new/font.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
     {% if site.cloudflare_web_analytics_site_id %}
     <!-- Cloudflare Web Analytics -->
@@ -80,7 +81,7 @@
           <a href="{{ '/README.en.html#selected-work' | relative_url }}">Work</a>
           <a href="{{ '/TECHNOLOGIES.en.html' | relative_url }}">Technologies</a>
           {% else %}
-          <a href="{{ '/#selected-work' | relative_url }}">実績</a>
+          <a href="{{ '/#selected-work' | relative_url }}">仕事</a>
           <a href="{{ '/TECHNOLOGIES.html' | relative_url }}">使用技術</a>
           {% endif %}
           <button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="site-search">
@@ -111,7 +112,7 @@
           <span class="visually-hidden">{% if page.lang == 'en' %}Search terms{% else %}検索語{% endif %}</span>
           <input type="search" data-search-input autocomplete="off" spellcheck="false" placeholder="{% if page.lang == 'en' %}Try “AI” or “cloud architecture”{% else %}「AI」「クラウド設計」など{% endif %}">
         </label>
-        <p class="site-search__status" data-search-status role="status" aria-live="polite">{% if page.lang == 'en' %}Enter a keyword to search profiles, work, and technologies.{% else %}プロフィール、実績、使用技術から検索できます。{% endif %}</p>
+        <p class="site-search__status" data-search-status role="status" aria-live="polite">{% if page.lang == 'en' %}Enter a keyword to search profiles, work, and technologies.{% else %}プロフィール、仕事、使用技術から検索できます。{% endif %}</p>
         <ol class="site-search__results" data-search-results></ol>
         <p class="site-search__privacy">{% if page.lang == 'en' %}Your search stays in this browser and is not sent externally.{% else %}検索語はブラウザ内だけで処理され、外部には送信されません。{% endif %}</p>
       </div>
@@ -124,7 +125,8 @@
           {% if page.lang == 'en' %}
           <p class="hero__role">Tech Lead / Software Engineer</p>
           <h1 id="hero-title">Yosuke Tanaka</h1>
-          <p class="hero__lead">I am the tech lead on a web service, and I also work on an AI agent proof of concept. Before that, I designed the cloud infrastructure for a SaaS product, ran a data analytics platform, and worked on an AI search proof of concept.</p>
+          <p class="hero__lead">I am the tech lead for a web service, and I am also working on an AI agent PoC.</p>
+          <p class="hero__lead">I became a software engineer in 2021 and have worked on application development and on building and running cloud infrastructure.</p>
           <ul class="profile-meta" aria-label="Profile details">
             <li>Tokyo, Japan</li>
           </ul>
@@ -137,7 +139,8 @@
           {% else %}
           <p class="hero__role">テックリード / ソフトウェアエンジニア</p>
           <h1 id="hero-title">田中 遥介</h1>
-          <p class="hero__lead">Webサービスの開発でテックリードをしています。AIエージェントのPoCにも携わっています。これまでに、SaaSのクラウド基盤の設計、データ分析基盤の運用、AI検索のPoCを担当しました。</p>
+          <p class="hero__lead">Webサービス開発のテックリードをしています。AIエージェントのPoCにも携わっています。</p>
+          <p class="hero__lead">2021年に開発エンジニアとして転職し、アプリ開発と、クラウド環境でのインフラ構築・運用に携わってきました。</p>
           <ul class="profile-meta" aria-label="プロフィール情報">
             <li>東京</li>
           </ul>
@@ -183,7 +186,7 @@
           </div>
           <div class="site-footer__contact">
             <h2>Contact</h2>
-            <p>{% if page.lang == 'en' %}If you’d like to get in touch, feel free to use one of the links below.{% else %}何かありましたら、以下の連絡先からお気軽にどうぞ。{% endif %}</p>
+            <p>{% if page.lang == 'en' %}You can reach me here.{% else %}ご連絡は以下からお願いします。{% endif %}</p>
             <nav class="site-footer__social" aria-label="{% if page.lang == 'en' %}Contact options and external profiles{% else %}連絡先と外部プロフィール{% endif %}">
               <a href="https://github.com/yodev21" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><img src="{{ '/assets/icons/github.svg' | relative_url }}" alt="" width="22" height="22"></a>
               <a href="https://youtrust.jp/users/yodev21" aria-label="YOUTRUST" title="YOUTRUST" target="_blank" rel="noopener"><img src="{{ '/assets/icons/youtrust.svg' | relative_url }}" alt="" width="22" height="22"></a>
@@ -198,7 +201,7 @@
             </nav>
             {% if site.contact_email and site.contact_email != '' %}
             <span class="site-footer__email-status" data-email-status data-copied-label="{% if page.lang == 'en' %}Email address copied.{% else %}メールアドレスをコピーしました。{% endif %}" aria-live="polite"></span>
-            <p class="site-footer__email-note">{% if page.lang == 'en' %}I usually check email about once a week, so my reply may take some time.{% else %}メールは週に1回程度の確認になることがあります。返信が遅くなる場合がありますが、ご了承ください。{% endif %}</p>
+            <p class="site-footer__email-note">{% if page.lang == 'en' %}I usually check email about once a week, so my reply may take some time.{% else %}メールの確認は週に1回程度のため、返信が遅くなる場合があります。{% endif %}</p>
             {% endif %}
           </div>
         </div>
