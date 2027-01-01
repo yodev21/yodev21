@@ -11,13 +11,6 @@
 
 小説と朗読の投稿サイトです。作家が投稿した小説に声優・ナレーターが朗読を申請し、許可を得た作品をYouTubeなどで公開できます。
 
-<dl class="spec">
-  <div><dt>期間</dt><dd>2022年4月〜</dd></div>
-  <div><dt>体制</dt><dd>2名（企画・開発・インフラを担当）</dd></div>
-  <div><dt>技術</dt><dd>Go / Next.js / PostgreSQL / Google Cloud / Cloudflare / Terraform</dd></div>
-  <div><dt>規模</dt><dd>小説 約640作品、朗読 約430作品</dd></div>
-</dl>
-
 <div class="shots">
   <figure>
     <img src="assets/images/projects/kikusyo-top.webp" alt="聴くっしょ！のトップページ" width="1200" height="420" loading="lazy">
@@ -29,6 +22,13 @@
   </figure>
 </div>
 
+<dl class="spec">
+  <div><dt>期間</dt><dd>2022年4月〜</dd></div>
+  <div><dt>体制</dt><dd>2名（企画・開発・インフラを担当）</dd></div>
+  <div><dt>技術</dt><dd>Go / Next.js / PostgreSQL / Google Cloud / Cloudflare / Terraform</dd></div>
+  <div><dt>規模</dt><dd>小説 約640作品、朗読 約430作品</dd></div>
+</dl>
+
 2026年に、Ruby on RailsとAWSの構成からGo、Next.js、Google Cloudへ移行しました。
 
 <figure class="architecture-diagram">
@@ -36,29 +36,11 @@
   <figcaption>現在の構成</figcaption>
 </figure>
 
-<div class="entry">
-<a class="entry__image" href="projects/personal/02_小説朗読投稿サービス_移行.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/delivery.svg" alt="" loading="lazy"></a>
-
-<h4><a href="projects/personal/02_小説朗読投稿サービス_移行.html">RailsからGoとNext.jsへの移行</a></h4>
-
-<p class="entry__tech">Cloud Run / Cloud SQL / Terraform / GitHub Actions</p>
-</div>
-
-<div class="entry">
-<a class="entry__image" href="projects/personal/03_小説朗読投稿サービス_セキュリティ.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/security.svg" alt="" loading="lazy"></a>
-
-<h4><a href="projects/personal/03_小説朗読投稿サービス_セキュリティ.html">セキュリティ対策</a></h4>
-
-<p class="entry__tech">Cloudflare WAF / distroless / Trivy / BigQuery</p>
-</div>
-
-<div class="entry">
-<a class="entry__image" href="projects/personal/01_小説朗読投稿サービス.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/before.svg" alt="" loading="lazy"></a>
-
-<h4><a href="projects/personal/01_小説朗読投稿サービス.html">Railsで動かしていた頃の構成</a></h4>
-
-<p class="entry__tech">Lightsail / EC2 / Lambda / CloudWatch</p>
-</div>
+<ul class="links">
+  <li><a href="projects/personal/02_小説朗読投稿サービス_移行.html">RailsからGoとNext.jsへの移行</a><span>Cloud Run / Cloud SQL / Terraform / GitHub Actions</span></li>
+  <li><a href="projects/personal/03_小説朗読投稿サービス_セキュリティ.html">セキュリティ対策</a><span>Cloudflare WAF / distroless / Trivy / BigQuery</span></li>
+  <li><a href="projects/personal/01_小説朗読投稿サービス.html">Railsで動かしていた頃の構成</a><span>Lightsail / EC2 / Lambda / CloudWatch</span></li>
+</ul>
 
 <h3>SSGL</h3>
 
@@ -71,13 +53,14 @@
   <div><dt>受賞</dt><dd>プログラミングスクール卒業生のコンテスト「editch」審査員賞</dd></div>
 </dl>
 
-<div class="entry">
-<a class="entry__image" href="projects/personal/00_SSGL.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/ssgl.svg" alt="" loading="lazy"></a>
+<figure class="architecture-diagram">
+  <img src="assets/images/architecture/ssgl.svg" alt="SSGLの構成図。Route 53とELBを経由してパブリックサブネットのEC2で動くNginxとRailsに接続し、データベースはプライベートサブネットのRDS、画像はS3を使用している。CircleCIとCapistranoを使ってデプロイする" loading="lazy">
+  <figcaption>2020年当時の構成</figcaption>
+</figure>
 
-<h4><a href="projects/personal/00_SSGL.html">SSGLの機能と構成</a></h4>
-
-<p class="entry__tech">Ruby on Rails / EC2 / RDS / CircleCI / Capistrano</p>
-</div>
+<ul class="links">
+  <li><a href="projects/personal/00_SSGL.html">SSGLの機能と構成</a><span>Ruby on Rails / EC2 / RDS / CircleCI / Capistrano</span></li>
+</ul>
 
 <h2 id="interviews">インタビュー</h2>
 
