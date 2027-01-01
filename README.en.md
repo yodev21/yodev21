@@ -11,13 +11,6 @@
 
 A site for novels and readings. Voice actors and narrators request permission to read a novel, and can publish the approved work on YouTube and elsewhere.
 
-<dl class="spec">
-  <div><dt>Period</dt><dd>April 2022 –</dd></div>
-  <div><dt>Team</dt><dd>2 people (planning, development and infrastructure)</dd></div>
-  <div><dt>Stack</dt><dd>Go / Next.js / PostgreSQL / Google Cloud / Cloudflare / Terraform</dd></div>
-  <div><dt>Content</dt><dd>About 640 novels and 430 readings</dd></div>
-</dl>
-
 <div class="shots">
   <figure>
     <img src="assets/images/projects/kikusyo-top.webp" alt="The Kikusyo top page" width="1200" height="420" loading="lazy">
@@ -29,6 +22,13 @@ A site for novels and readings. Voice actors and narrators request permission to
   </figure>
 </div>
 
+<dl class="spec">
+  <div><dt>Period</dt><dd>April 2022 –</dd></div>
+  <div><dt>Team</dt><dd>2 people (planning, development and infrastructure)</dd></div>
+  <div><dt>Stack</dt><dd>Go / Next.js / PostgreSQL / Google Cloud / Cloudflare / Terraform</dd></div>
+  <div><dt>Content</dt><dd>About 640 novels and 430 readings</dd></div>
+</dl>
+
 Migrated in 2026 from Ruby on Rails and AWS to Go, Next.js and Google Cloud.
 
 <figure class="architecture-diagram">
@@ -38,29 +38,11 @@ Migrated in 2026 from Ruby on Rails and AWS to Go, Next.js and Google Cloud.
 
 The pages below are in Japanese.
 
-<div class="entry">
-<a class="entry__image" href="projects/personal/02_小説朗読投稿サービス_移行.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/delivery.svg" alt="" loading="lazy"></a>
-
-<h4><a href="projects/personal/02_小説朗読投稿サービス_移行.html">Moving from Rails to Go and Next.js</a></h4>
-
-<p class="entry__tech">Cloud Run / Cloud SQL / Terraform / GitHub Actions</p>
-</div>
-
-<div class="entry">
-<a class="entry__image" href="projects/personal/03_小説朗読投稿サービス_セキュリティ.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/security.svg" alt="" loading="lazy"></a>
-
-<h4><a href="projects/personal/03_小説朗読投稿サービス_セキュリティ.html">Security</a></h4>
-
-<p class="entry__tech">Cloudflare WAF / distroless / Trivy / BigQuery</p>
-</div>
-
-<div class="entry">
-<a class="entry__image" href="projects/personal/01_小説朗読投稿サービス.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/before.svg" alt="" loading="lazy"></a>
-
-<h4><a href="projects/personal/01_小説朗読投稿サービス.html">Previous architecture on Rails</a></h4>
-
-<p class="entry__tech">Lightsail / EC2 / Lambda / CloudWatch</p>
-</div>
+<ul class="links">
+  <li><a href="projects/personal/02_小説朗読投稿サービス_移行.html">Moving from Rails to Go and Next.js</a><span>Cloud Run / Cloud SQL / Terraform / GitHub Actions</span></li>
+  <li><a href="projects/personal/03_小説朗読投稿サービス_セキュリティ.html">Security</a><span>Cloudflare WAF / distroless / Trivy / BigQuery</span></li>
+  <li><a href="projects/personal/01_小説朗読投稿サービス.html">Previous architecture on Rails</a><span>Lightsail / EC2 / Lambda / CloudWatch</span></li>
+</ul>
 
 <h3>SSGL</h3>
 
@@ -73,13 +55,14 @@ A learning support service for programming beginners and their mentors. Mentors 
   <div><dt>Award</dt><dd>Judge’s award at editch, a contest for programming school graduates</dd></div>
 </dl>
 
-<div class="entry">
-<a class="entry__image" href="projects/personal/00_SSGL.html" tabindex="-1" aria-hidden="true"><img src="assets/images/architecture/ssgl.svg" alt="" loading="lazy"></a>
+<figure class="architecture-diagram">
+  <img src="assets/images/architecture/ssgl.svg" alt="SSGL architecture: Route 53, ELB, EC2 in a public subnet and RDS in a private subnet" loading="lazy">
+  <figcaption>Architecture in 2020</figcaption>
+</figure>
 
-<h4><a href="projects/personal/00_SSGL.html">Features and architecture of SSGL</a></h4>
-
-<p class="entry__tech">Ruby on Rails / EC2 / RDS / CircleCI / Capistrano</p>
-</div>
+<ul class="links">
+  <li><a href="projects/personal/00_SSGL.html">Features and architecture of SSGL</a><span>Ruby on Rails / EC2 / RDS / CircleCI / Capistrano</span></li>
+</ul>
 
 <h2 id="interviews">Interviews (Japanese)</h2>
 
