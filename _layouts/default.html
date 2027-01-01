@@ -30,7 +30,6 @@
         "description": {{ profile_description | strip | jsonify }},
         "image": {{ '/assets/images/profile.jpg' | absolute_url | jsonify }},
         "jobTitle": "Tech Lead / Software Engineer",
-        "worksFor": { "@type": "Organization", "name": "{% if page.lang == 'en' %}LTS, Inc.{% else %}株式会社エル・ティー・エス{% endif %}" },
         "sameAs": [
           "https://github.com/yodev21",
           "https://youtrust.jp/users/yodev21",
@@ -78,11 +77,9 @@
         </a>
         <nav class="site-nav" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}メインナビゲーション{% endif %}">
           {% if page.lang == 'en' %}
-          <a href="{{ '/README.en.html#about' | relative_url }}">About</a>
           <a href="{{ '/README.en.html#selected-work' | relative_url }}">Work</a>
           <a href="{{ '/TECHNOLOGIES.en.html' | relative_url }}">Technologies</a>
           {% else %}
-          <a href="{{ '/#about' | relative_url }}">プロフィール</a>
           <a href="{{ '/#selected-work' | relative_url }}">実績</a>
           <a href="{{ '/TECHNOLOGIES.html' | relative_url }}">使用技術</a>
           {% endif %}
@@ -127,10 +124,9 @@
           {% if page.lang == 'en' %}
           <p class="hero__role">Tech Lead / Software Engineer</p>
           <h1 id="hero-title">Yosuke Tanaka</h1>
-          <p class="hero__statement">From shaping the idea to keeping it running.</p>
-          <p class="hero__lead">I work from requirements through design, development, and operations. I revisit the architecture and the way we work as scale, cost, and real usage change. My current focus is AI-assisted development.</p>
+          <p class="hero__lead">I am a tech lead working on AI agents and web services. Before that, I designed the cloud infrastructure for a SaaS product, ran a data analytics platform, and worked on an AI search proof of concept.</p>
           <ul class="profile-meta" aria-label="Profile details">
-            <li>LTS, Inc.</li><li>Tokyo, Japan</li>
+            <li>Tokyo, Japan</li>
           </ul>
           <nav class="hero-social" aria-label="Primary external profiles">
             <a href="https://github.com/yodev21" aria-label="GitHub (opens in a new tab)" title="GitHub" target="_blank" rel="noopener"><img src="{{ '/assets/icons/github.svg' | relative_url }}" alt="" width="26" height="26"></a>
@@ -141,10 +137,9 @@
           {% else %}
           <p class="hero__role">テックリード / ソフトウェアエンジニア</p>
           <h1 id="hero-title">田中 遥介</h1>
-          <p class="hero__statement">考えるところから、動かし続けるところまで。</p>
-          <p class="hero__lead">要求整理から設計、開発、運用までを担っています。規模やコスト、実際の使われ方を見て、構成と進め方を選び直します。現在はAIを活用した開発に取り組んでいます。</p>
+          <p class="hero__lead">AIエージェントとWebサービスの開発で、テックリードをしています。これまでに、SaaSのクラウド基盤の設計、データ分析基盤の運用、AI検索のPoCを担当しました。</p>
           <ul class="profile-meta" aria-label="プロフィール情報">
-            <li>株式会社エル・ティー・エス</li><li>東京</li>
+            <li>東京</li>
           </ul>
           <nav class="hero-social" aria-label="主な外部プロフィール">
             <a href="https://github.com/yodev21" aria-label="GitHub（新しいタブで開く）" title="GitHub" target="_blank" rel="noopener"><img src="{{ '/assets/icons/github.svg' | relative_url }}" alt="" width="26" height="26"></a>
@@ -185,7 +180,6 @@
           <div class="site-footer__identity">
             <a class="site-footer__name" href="{% if page.lang == 'en' %}{{ '/README.en.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Yosuke Tanaka{% else %}田中 遥介{% endif %}</a>
             <p>Tech Lead / Software Engineer</p>
-            <p class="site-footer__statement">{% if page.lang == 'en' %}From shaping the idea to keeping it running.{% else %}考えるところから、動かし続けるところまで。{% endif %}</p>
           </div>
           <div class="site-footer__contact">
             <h2>Contact</h2>

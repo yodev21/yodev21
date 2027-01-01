@@ -1,6 +1,6 @@
 title: 田中遥介 / yodev21
 tagline: Tech Lead
-description: 田中遥介（yodev21）のプロフィール。要求整理からクラウド設計、アプリケーション開発、本番運用までを担うテックリードです。
+description: 田中遥介（yodev21）のプロフィール。AIエージェントとWebサービスの開発に携わるテックリードです。
 url: https://yodev21.github.io
 baseurl: /yodev21
 lang: ja
@@ -38,7 +38,7 @@ defaults:
       title: テックリード・ソフトウェアエンジニア
       search_title: 田中遥介 — プロフィール
       image: /assets/images/profile.jpg
-      description: 田中遥介（yodev21）のプロフィール。要求整理からクラウド設計、アプリケーション開発、本番運用までを担うテックリードです。
+      description: 田中遥介（yodev21）のプロフィール。AIエージェントとWebサービスの開発に携わるテックリードです。
       permalink: /
       alternates:
         ja: /
@@ -49,7 +49,7 @@ defaults:
       title: Tech Lead / Software Engineer
       search_title: Yosuke Tanaka — Profile
       image: /assets/images/profile.jpg
-      description: Profile of Yosuke Tanaka (yodev21), a tech lead working across requirements, cloud architecture, application development, and production operations.
+      description: Profile of Yosuke Tanaka (yodev21), a tech lead working on AI agents and web services.
       lang: en
       locale: en_US
       alternates:
