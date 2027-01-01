@@ -2,7 +2,7 @@
 
 [Back to profile](README.en.md) · [日本語](TECHNOLOGIES.md)
 
-Technologies used across professional and personal projects. See the [profile](README.en.md#current-technologies) for core technologies.
+Technologies I have used at work and in personal projects.
 
 | Category | Technologies |
 |----------|-------------|

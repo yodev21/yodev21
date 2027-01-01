@@ -7,7 +7,7 @@ lang: ja
 locale: ja_JP
 cloudflare_web_analytics_site_id: 282bea37e8344754aae7cfeaa2033596
 contact_email: yodev21.business@gmail.com
-profile_last_modified: 2026-12-31
+profile_last_modified: 2027-01-01
 theme: jekyll-theme-primer
 plugins:
   - jekyll-seo-tag
@@ -25,6 +25,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - scripts
+  - package.json
+  - package-lock.json
+  - node_modules
 defaults:
   - scope:
       path: ""
@@ -116,44 +119,56 @@ defaults:
     values:
       title: 個人開発
       search_title: 個人開発
-      description: 2022年から運営中の小説・朗読投稿サービス「聴くっしょ！」の開発・運用、リアーキテクチャ、セキュリティの記録です。
+      description: 個人で開発した「聴くっしょ！」と「SSGL」の構成と使用技術です。
       image: /assets/images/projects/kikusyo-card.webp
       breadcrumbs:
         - name: ホーム
           url: /
         - name: 個人開発
+  - scope:
+      path: projects/personal/00_SSGL.md
+    values:
+      title: SSGL
+      search_title: SSGL（学習支援サービス）
+      description: プログラミング初学者とメンター向けの学習支援サービス「SSGL」の機能と構成です。
+      breadcrumbs:
+        - name: ホーム
+          url: /
+        - name: 個人開発
+          url: /projects/personal/
+        - name: SSGL
   - scope:
       path: projects/personal/01_小説朗読投稿サービス.md
     values:
-      title: 小説・朗読投稿サービスの開発・運用
-      search_title: 小説・朗読投稿サービスの開発・運用
-      description: 「聴くっしょ！」の旧システムをRuby on RailsとAWS Lightsailで開発・運用した記録です。
+      title: Railsでの開発・運用
+      search_title: Railsでの開発・運用
+      description: 「聴くっしょ！」をRailsで開発・運用していたときの体制と構成です。
       image: /assets/images/projects/kikusyo-card.webp
       breadcrumbs:
         - name: ホーム
           url: /
         - name: 個人開発
           url: /projects/personal/
-        - name: 小説・朗読投稿サービスの開発・運用
+        - name: Railsでの開発・運用
   - scope:
       path: projects/personal/02_小説朗読投稿サービス_移行.md
     values:
-      title: 小説・朗読投稿サービスのリアーキテクチャ
-      search_title: 小説・朗読投稿サービスのリアーキテクチャ
-      description: 運営中の「聴くっしょ！」をGo・Next.js・Google Cloudへ移行し、開発・品質管理・運用基盤を再設計した記録です。
+      title: RailsからGoとNext.jsへの移行
+      search_title: RailsからGoとNext.jsへの移行
+      description: 「聴くっしょ！」をRailsからGoとNext.jsに移行した理由と構成です。
       image: /assets/images/projects/kikusyo-card.webp
       breadcrumbs:
         - name: ホーム
           url: /
         - name: 個人開発
           url: /projects/personal/
-        - name: リアーキテクチャ
+        - name: 移行
   - scope:
       path: projects/personal/03_小説朗読投稿サービス_セキュリティ.md
     values:
-      title: 小説・朗読投稿サービスのセキュリティ
-      search_title: 小説・朗読投稿サービスのセキュリティ
-      description: 「聴くっしょ！」で、構築時から組み込んだ対策と、運用後にアクセスログをもとに段階的に強化した内容の記録です。
+      title: セキュリティ対策
+      search_title: セキュリティ対策
+      description: 「聴くっしょ！」で行っているセキュリティ対策です。
       image: /assets/images/projects/kikusyo-card.webp
       breadcrumbs:
         - name: ホーム
