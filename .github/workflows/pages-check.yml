@@ -85,7 +85,7 @@ jobs:
           for icon in ('github.svg', 'wantedly.svg', 'youtrust.svg', 'linkedin.ico', 'lapras.png', 'qiita.svg', 'x.svg'):
               assert Path('_site/assets/icons', icon).exists(), icon
           assert Path('_site/assets/icons/favicon.svg').exists()
-          assert Path('_site/assets/images/projects/kikusyo-card.webp').exists()
+          assert Path('_site/assets/images/projects/kikusyo-top.webp').exists()
           robots = Path('_site/robots.txt').read_text()
           assert 'Disallow' not in robots and 'Sitemap' not in robots
           breadcrumb_pages = {
@@ -154,7 +154,7 @@ jobs:
           assert technologies_en.count('<table>') == 1
           assert 'id="works"' in home
           assert 'https://kikusyo.com/' in home
-          assert 'assets/images/projects/kikusyo-card.webp' in home
+          assert 'assets/images/projects/kikusyo-top.webp' in home
           assert '<h1' in Path('_site/projects/personal/01_小説朗読投稿サービス.html').read_text()
           assert '<h1' in Path('_site/projects/personal/02_小説朗読投稿サービス_移行.html').read_text()
           assert '<h1' in Path('_site/projects/personal/03_小説朗読投稿サービス_セキュリティ.html').read_text()
