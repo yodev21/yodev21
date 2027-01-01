@@ -15,9 +15,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Check search script syntax
+      - name: Check script syntax
         run: |
-          node --check assets/js/search.js
           node --check assets/js/contact.js
       - name: Check Japanese writing
         run: |
@@ -82,16 +81,11 @@ jobs:
           for rendered_page in Path('_site').rglob('*.html'):
               assert Head(rendered_page.read_text()).meta.get('robots') == 'noindex', rendered_page
           assert not Path('_site/sitemap.xml').exists()
-          assert Path('_site/search.json').exists()
-          assert Path('_site/assets/js/search.js').exists()
           assert Path('_site/assets/js/contact.js').exists()
           for icon in ('github.svg', 'wantedly.svg', 'youtrust.svg', 'linkedin.ico', 'lapras.png', 'qiita.svg', 'x.svg'):
               assert Path('_site/assets/icons', icon).exists(), icon
           assert Path('_site/assets/icons/favicon.svg').exists()
           assert Path('_site/assets/images/projects/kikusyo-card.webp').exists()
-          search_index = Path('_site/search.json').read_text()
-          assert '田中遥介 — プロフィール' in search_index
-          assert 'Technologies Used' in search_index
           robots = Path('_site/robots.txt').read_text()
           assert 'Disallow' not in robots and 'Sitemap' not in robots
           breadcrumb_pages = {
@@ -99,11 +93,10 @@ jobs:
               'TECHNOLOGIES.en.html': 2,
               'PRIVACY.html': 2,
               'PRIVACY.en.html': 2,
-              'projects/personal/index.html': 2,
-              'projects/personal/00_SSGL.html': 3,
-              'projects/personal/01_小説朗読投稿サービス.html': 3,
-              'projects/personal/02_小説朗読投稿サービス_移行.html': 3,
-              'projects/personal/03_小説朗読投稿サービス_セキュリティ.html': 3,
+              'projects/personal/00_SSGL.html': 2,
+              'projects/personal/01_小説朗読投稿サービス.html': 2,
+              'projects/personal/02_小説朗読投稿サービス_移行.html': 2,
+              'projects/personal/03_小説朗読投稿サービス_セキュリティ.html': 2,
           }
           for filename, count in breadcrumb_pages.items():
               rendered = Path('_site', filename).read_text()
@@ -120,10 +113,6 @@ jobs:
           assert 'id="hero-title"' in home
           assert 'assets/images/profile.jpg' in home
           hero = home.split('class="hero"', 1)[1].split('</section>', 1)[0]
-          assert hero.count('class="hero-social"') == 1
-          assert hero.count('<a ') == 4
-          for profile in ('https://github.com/yodev21', 'https://qiita.com/yokku21', 'https://x.com/yodev21', 'https://www.linkedin.com/in/yodev21'):
-              assert profile in hero
           for profile in ('https://youtrust.jp/users/yodev21', 'https://www.wantedly.com/users/62400896', 'https://lapras.com/public/CZQQR6J'):
               assert profile not in hero, profile
           assert '"@type": "ProfilePage"' in home
@@ -139,9 +128,6 @@ jobs:
           assert 'class="site-footer__bottom"' in footer
           for profile in ('https://github.com/yodev21', 'https://youtrust.jp/users/yodev21', 'https://www.wantedly.com/users/62400896', 'https://www.linkedin.com/in/yodev21'):
               assert profile in footer
-          assert '/yodev21/projects/personal/' in footer
-          assert 'data-search-dialog' in home
-          assert 'data-search-index="/yodev21/search.json"' in home
           assert '<h2 id="リンク">' not in home
           assert 'class="site-footer__social"' in footer
           assert 'assets/icons/github.svg' in footer
@@ -154,13 +140,10 @@ jobs:
               assert 'mailto:yodev21.business@gmail.com' in rendered_home
           assert 'href="/yodev21/#contact"' not in home
           assert 'href="/yodev21/README.en.html#contact"' not in home_en
-          assert 'ご連絡は以下からお願いします。' in home
           assert 'メールの確認は週に1回程度のため、' in home
-          assert 'You can reach me here.' in home_en
           assert 'I usually check email about once a week' in home_en
           assert '>プライバシー</a>' in home
           assert '>Privacy</a>' in home_en
-          assert home.count('class="article-list"') == 2
           for rendered_home in (home, home_en):
               assert 'class="experience-details"' not in rendered_home
           assert not list(Path('_site').glob('EXPERIENCE*'))
@@ -169,33 +152,31 @@ jobs:
           technologies_en = Path('_site/TECHNOLOGIES.en.html').read_text()
           assert technologies.count('<table>') == 1
           assert technologies_en.count('<table>') == 1
-          assert 'id="selected-work"' in home
-          personal = Path('_site/projects/personal/index.html').read_text()
-          assert 'class="stack-summary"' in personal
-          assert 'class="product-card"' in personal
-          assert 'property="og:image"' in personal
-          assert 'assets/images/projects/kikusyo-card.webp' in personal
-          assert 'https://kikusyo.com/' in personal
-          assert '運営中' in personal
-          assert '<dt>クラウド</dt>' in personal
+          assert 'id="works"' in home
+          assert 'https://kikusyo.com/' in home
+          assert 'assets/images/projects/kikusyo-card.webp' in home
           assert '<h1' in Path('_site/projects/personal/01_小説朗読投稿サービス.html').read_text()
           assert '<h1' in Path('_site/projects/personal/02_小説朗読投稿サービス_移行.html').read_text()
           assert '<h1' in Path('_site/projects/personal/03_小説朗読投稿サービス_セキュリティ.html').read_text()
           assert 'ページ下部の連絡先をご利用ください。' in Path('_site/PRIVACY.html').read_text()
           assert 'contact options in the page footer' in Path('_site/PRIVACY.en.html').read_text()
-          architecture = Path('_site/projects/personal/02_小説朗読投稿サービス_移行.html').read_text()
-          assert architecture.count('class="architecture-diagram"') == 4
-          assert 'language-mermaid' not in architecture
-          for diagram in ('before.svg', 'delivery-before.svg', 'runtime.svg', 'delivery.svg'):
-              assert Path('_site/assets/images/architecture', diagram).exists(), diagram
-              assert 'assets/images/architecture/' + diagram in architecture
+          diagrams = {
+              '00_SSGL.html': ('ssgl.svg',),
+              '01_小説朗読投稿サービス.html': ('before.svg', 'delivery-before.svg'),
+              '02_小説朗読投稿サービス_移行.html': ('runtime.svg', 'delivery.svg'),
+              '03_小説朗読投稿サービス_セキュリティ.html': ('security.svg',),
+          }
+          for filename, names in diagrams.items():
+              rendered = Path('_site/projects/personal', filename).read_text()
+              assert rendered.count('class="architecture-diagram"') == len(names), filename
+              for name in names:
+                  assert Path('_site/assets/images/architecture', name).exists(), name
+                  assert 'assets/images/architecture/' + name in rendered, name
           css = Path('_site/assets/css/style.css').read_text()
           assert '--accent:' in css
-          assert '.hero-social' in css
           assert '.site-footer__contact' in css
           assert 'overflow-wrap:anywhere' in css.replace(' ', '')
           assert '@media (max-width: 520px)' in css
-          assert '.article-card__body>p:not(.article-card__source)' in css.replace(' ', '')
           assert 'prefers-reduced-motion' in css
           print('SEO, navigation, portfolio structure and responsive styles OK')
           PY

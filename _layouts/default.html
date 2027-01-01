@@ -71,24 +71,19 @@
       <div class="site-header__inner">
         <a class="brand" href="{% if page.lang == 'en' %}{{ '/README.en.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
           {% if page.lang == 'en' %}
-          <strong>Yosuke Tanaka</strong><span>Software Engineer</span>
+          <strong>Yosuke Tanaka</strong>
           {% else %}
-          <strong>田中 遥介</strong><span>Software Engineer</span>
+          <strong>田中 遥介</strong>
           {% endif %}
         </a>
         <nav class="site-nav" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}メインナビゲーション{% endif %}">
           {% if page.lang == 'en' %}
-          <a href="{{ '/README.en.html#selected-work' | relative_url }}">Work</a>
+          <a href="{{ '/README.en.html#works' | relative_url }}">Works</a>
           <a href="{{ '/TECHNOLOGIES.en.html' | relative_url }}">Technologies</a>
           {% else %}
-          <a href="{{ '/#selected-work' | relative_url }}">仕事</a>
+          <a href="{{ '/#works' | relative_url }}">作ったもの</a>
           <a href="{{ '/TECHNOLOGIES.html' | relative_url }}">使用技術</a>
           {% endif %}
-          <button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="site-search">
-            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
-            <span>{% if page.lang == 'en' %}Search{% else %}検索{% endif %}</span>
-            <kbd>⌘K</kbd>
-          </button>
           {% if page.lang == 'en' %}
           <a class="language-link" href="{{ '/' | relative_url }}" lang="ja">日本語</a>
           {% else %}
@@ -98,58 +93,19 @@
       </div>
     </header>
 
-    <dialog class="site-search" id="site-search" data-search-dialog data-search-index="{{ '/search.json' | relative_url }}" aria-labelledby="search-title">
-      <div class="site-search__panel">
-        <div class="site-search__header">
-          <div>
-            <p class="site-search__eyebrow">Site search</p>
-            <h2 id="search-title">{% if page.lang == 'en' %}Search this site{% else %}サイト内検索{% endif %}</h2>
-          </div>
-          <button class="site-search__close" type="button" data-search-close aria-label="{% if page.lang == 'en' %}Close search{% else %}検索を閉じる{% endif %}">×</button>
-        </div>
-        <label class="site-search__field">
-          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
-          <span class="visually-hidden">{% if page.lang == 'en' %}Search terms{% else %}検索語{% endif %}</span>
-          <input type="search" data-search-input autocomplete="off" spellcheck="false" placeholder="{% if page.lang == 'en' %}Try “AI” or “cloud architecture”{% else %}「AI」「クラウド設計」など{% endif %}">
-        </label>
-        <p class="site-search__status" data-search-status role="status" aria-live="polite">{% if page.lang == 'en' %}Enter a keyword to search profiles, work, and technologies.{% else %}プロフィール、仕事、使用技術から検索できます。{% endif %}</p>
-        <ol class="site-search__results" data-search-results></ol>
-        <p class="site-search__privacy">{% if page.lang == 'en' %}Your search stays in this browser and is not sent externally.{% else %}検索語はブラウザ内だけで処理され、外部には送信されません。{% endif %}</p>
-      </div>
-    </dialog>
 
     {% if is_home %}
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__inner">
         <div class="hero__copy">
           {% if page.lang == 'en' %}
-          <p class="hero__role">Tech Lead / Software Engineer</p>
           <h1 id="hero-title">Yosuke Tanaka</h1>
-          <p class="hero__lead">I am the tech lead for a web service, and I am also working on an AI agent PoC.</p>
-          <p class="hero__lead">I became a software engineer in 2021 and have worked on application development and on building and running cloud infrastructure.</p>
-          <ul class="profile-meta" aria-label="Profile details">
-            <li>Tokyo, Japan</li>
-          </ul>
-          <nav class="hero-social" aria-label="Primary external profiles">
-            <a href="https://github.com/yodev21" aria-label="GitHub (opens in a new tab)" title="GitHub" target="_blank" rel="noopener"><img src="{{ '/assets/icons/github.svg' | relative_url }}" alt="" width="26" height="26"></a>
-            <a href="https://qiita.com/yokku21" aria-label="Qiita (opens in a new tab)" title="Qiita" target="_blank" rel="noopener"><img src="{{ '/assets/icons/qiita.svg' | relative_url }}" alt="" width="26" height="26"></a>
-            <a href="https://x.com/yodev21" aria-label="X (opens in a new tab)" title="X" target="_blank" rel="noopener"><img src="{{ '/assets/icons/x.svg' | relative_url }}" alt="" width="26" height="26"></a>
-            <a href="https://www.linkedin.com/in/yodev21" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn" target="_blank" rel="noopener"><img src="{{ '/assets/icons/linkedin.ico' | relative_url }}" alt="" width="26" height="26"></a>
-          </nav>
+          <p class="hero__lead">I am a software engineer. At work I am the tech lead for a web service, and I am also working on an AI agent PoC.</p>
+          <p class="hero__lead">I moved into software development in 2021, and have worked on applications and on building and running cloud infrastructure on AWS, Azure and Google Cloud.</p>
           {% else %}
-          <p class="hero__role">テックリード / ソフトウェアエンジニア</p>
           <h1 id="hero-title">田中 遥介</h1>
-          <p class="hero__lead">Webサービス開発のテックリードをしています。AIエージェントのPoCにも携わっています。</p>
-          <p class="hero__lead">2021年に開発エンジニアとして転職し、アプリ開発と、クラウド環境でのインフラ構築・運用に携わってきました。</p>
-          <ul class="profile-meta" aria-label="プロフィール情報">
-            <li>東京</li>
-          </ul>
-          <nav class="hero-social" aria-label="主な外部プロフィール">
-            <a href="https://github.com/yodev21" aria-label="GitHub（新しいタブで開く）" title="GitHub" target="_blank" rel="noopener"><img src="{{ '/assets/icons/github.svg' | relative_url }}" alt="" width="26" height="26"></a>
-            <a href="https://qiita.com/yokku21" aria-label="Qiita（新しいタブで開く）" title="Qiita" target="_blank" rel="noopener"><img src="{{ '/assets/icons/qiita.svg' | relative_url }}" alt="" width="26" height="26"></a>
-            <a href="https://x.com/yodev21" aria-label="X（新しいタブで開く）" title="X" target="_blank" rel="noopener"><img src="{{ '/assets/icons/x.svg' | relative_url }}" alt="" width="26" height="26"></a>
-            <a href="https://www.linkedin.com/in/yodev21" aria-label="LinkedIn（新しいタブで開く）" title="LinkedIn" target="_blank" rel="noopener"><img src="{{ '/assets/icons/linkedin.ico' | relative_url }}" alt="" width="26" height="26"></a>
-          </nav>
+          <p class="hero__lead">ソフトウェアエンジニアです。仕事ではWebサービス開発のテックリードをしていて、AIエージェントのPoCにも携わっています。</p>
+          <p class="hero__lead">2021年に開発エンジニアとして転職し、アプリ開発とクラウド（AWS、Azure、Google Cloud）の構築・運用をしてきました。</p>
           {% endif %}
         </div>
         <figure class="hero__photo">
@@ -180,13 +136,8 @@
     <footer class="site-footer"{% if is_home %} id="contact"{% endif %}>
       <div class="site-footer__inner">
         <div class="site-footer__top">
-          <div class="site-footer__identity">
-            <a class="site-footer__name" href="{% if page.lang == 'en' %}{{ '/README.en.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Yosuke Tanaka{% else %}田中 遥介{% endif %}</a>
-            <p>Tech Lead / Software Engineer</p>
-          </div>
           <div class="site-footer__contact">
-            <h2>Contact</h2>
-            <p>{% if page.lang == 'en' %}You can reach me here.{% else %}ご連絡は以下からお願いします。{% endif %}</p>
+            <h2>{% if page.lang == 'en' %}Contact{% else %}連絡先{% endif %}</h2>
             <nav class="site-footer__social" aria-label="{% if page.lang == 'en' %}Contact options and external profiles{% else %}連絡先と外部プロフィール{% endif %}">
               <a href="https://github.com/yodev21" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><img src="{{ '/assets/icons/github.svg' | relative_url }}" alt="" width="22" height="22"></a>
               <a href="https://youtrust.jp/users/yodev21" aria-label="YOUTRUST" title="YOUTRUST" target="_blank" rel="noopener"><img src="{{ '/assets/icons/youtrust.svg' | relative_url }}" alt="" width="22" height="22"></a>
@@ -208,7 +159,6 @@
         <div class="site-footer__bottom">
           <nav class="site-footer__nav" aria-label="{% if page.lang == 'en' %}Footer navigation{% else %}フッターナビゲーション{% endif %}">
             <a href="{% if page.lang == 'en' %}{{ '/README.en.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Home{% else %}ホーム{% endif %}</a>
-            <a href="{{ '/projects/personal/' | relative_url }}">{% if page.lang == 'en' %}Personal project{% else %}個人開発{% endif %}</a>
             <a href="{% if page.lang == 'en' %}{{ '/TECHNOLOGIES.en.html' | relative_url }}{% else %}{{ '/TECHNOLOGIES.html' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Technologies{% else %}使用技術{% endif %}</a>
             <a href="{% if page.lang == 'en' %}{{ '/PRIVACY.en.html' | relative_url }}{% else %}{{ '/PRIVACY.html' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Privacy{% else %}プライバシー{% endif %}</a>
           </nav>
@@ -216,7 +166,6 @@
         </div>
       </div>
     </footer>
-    <script src="{{ '/assets/js/search.js' | relative_url }}" defer></script>
     <script src="{{ '/assets/js/contact.js' | relative_url }}" defer></script>
   </body>
 </html>
