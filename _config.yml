@@ -122,7 +122,7 @@ defaults:
     values:
       title: Railsで動かしていた頃の構成
       description: 「聴くっしょ！」をRailsとAWSで動かしていた頃の構成です。
-      image: /assets/images/projects/kikusyo-card.webp
+      image: /assets/images/projects/kikusyo-top.webp
       breadcrumbs:
         - name: ホーム
           url: /
@@ -132,7 +132,7 @@ defaults:
     values:
       title: RailsからGoとNext.jsへの移行
       description: 「聴くっしょ！」をRailsからGoとNext.jsに移行した理由と構成です。
-      image: /assets/images/projects/kikusyo-card.webp
+      image: /assets/images/projects/kikusyo-top.webp
       breadcrumbs:
         - name: ホーム
           url: /
@@ -142,7 +142,7 @@ defaults:
     values:
       title: セキュリティ対策
       description: 「聴くっしょ！」で行っているセキュリティ対策です。
-      image: /assets/images/projects/kikusyo-card.webp
+      image: /assets/images/projects/kikusyo-top.webp
       breadcrumbs:
         - name: ホーム
           url: /

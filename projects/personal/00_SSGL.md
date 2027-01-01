@@ -1,10 +1,10 @@
 # SSGL
 
-プログラミング初学者と、初学者をフォローするメンターに向けた学習支援サービスです。2020年に個人で開発し、プログラミングスクールの卒業生が作品を発表するコンテスト<a href="https://note.com/d_biz_share/n/n07cc2eac3b22" target="_blank" rel="noopener">editch</a>で審査員賞をいただきました。
+プログラミング初学者と、初学者をフォローするメンター向けの学習支援サービスです。サービス名は「Small Step is a Giant Leap」の略です。2020年に個人で開発し、プログラミングスクール卒業生のコンテスト<a href="https://note.com/d_biz_share/n/n07cc2eac3b22" target="_blank" rel="noopener">editch</a>で審査員賞をいただきました。
 
-初学者向けの学習サービスが充実している一方で、環境構築やバージョンの差異でつまずいたり、モチベーションを保てずに挫折する方が多いと感じていました。
+初学者向けの学習サービスが整っている中でも、環境構築やバージョンの差異で挫折する方が多いと感じていました。学習環境や習得度にも個人差があります。
 
-そのため、メンターが1人ひとりに合ったタスクを出し、理解度やモチベーションを確認しながら、タスクを見直していけるサービスを作りました。
+そのため、メンターが1人ひとりに合ったタスクを作成し、理解度とモチベーションを確認しながら見直していけるサービスを開発しました。
 
 ## 機能
 
@@ -20,8 +20,8 @@
   <figcaption>AWSの構成とデプロイの流れ</figcaption>
 </figure>
 
-Ruby on Railsで開発し、AWSのEC2で動かしていました。EC2はパブリックサブネットに、データベースのRDS（PostgreSQL）はプライベートサブネットに配置しています。
+Ruby on Railsで開発し、AWSのEC2で運用していました。EC2はパブリックサブネット、RDS（PostgreSQL）はプライベートサブネットに配置しています。
 
-CircleCIでRuboCopとRSpecを実行し、デプロイにはCapistranoを使用しました。
+CircleCIでRuboCopとRSpecを実行し、Capistranoでデプロイしています。
 
-コードは<a href="https://github.com/yodev21/ssgl" target="_blank" rel="noopener">GitHub</a>で公開しています。
+ソースコードは<a href="https://github.com/yodev21/ssgl" target="_blank" rel="noopener">GitHub</a>で公開しています。
