@@ -1,6 +1,6 @@
 <div class="github-profile-intro">
   <h1>Yosuke Tanaka — Tech Lead</h1>
-  <p>I am a tech lead working on AI agents and web services. Before that, I designed the cloud infrastructure for a SaaS product, ran a data analytics platform, and worked on an AI search proof of concept.</p>
+  <p>I am the tech lead on a web service, and I also work on an AI agent proof of concept. Before that, I designed the cloud infrastructure for a SaaS product, ran a data analytics platform, and worked on an AI search proof of concept.</p>
   <p><a href="README.md">日本語</a> · <a href="https://yodev21.github.io/yodev21/README.en.html">Profile website</a></p>
 </div>
 
@@ -18,9 +18,9 @@
 <h2 id="selected-work">Selected Work</h2>
 
 <div class="selected-work-list">
-  <h3>AI Agent and Web Service Development</h3>
+  <h3>Web Service and AI Agent Development</h3>
   <p><strong>Tech Lead · AWS / Azure / Google Cloud / Terraform / Python / Go / Next.js</strong></p>
-  <p>An AI agent proof of concept and a web service launch. I handle requirements, design, and implementation, and am also setting up operations for the web service.</p>
+  <p>For a web service launch, I handle requirements, design, implementation, and setting up operations. On an AI agent proof of concept, I work on design and implementation.</p>
   <h3>Novel &amp; Reading Service Re-architecture</h3>
   <p><strong>Personal Product · Go / Next.js / Google Cloud / Terraform</strong></p>
   <p>Rebuilt a Rails service (about 14,000 monthly page views at its peak) in Go and Next.js and moved it to Google Cloud. With AI agents, the migration took about one month.</p>

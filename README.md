@@ -1,6 +1,6 @@
 <div class="github-profile-intro">
   <h1>田中遥介 — Tech Lead</h1>
-  <p>AIエージェントとWebサービスの開発で、テックリードをしています。これまでに、SaaSのクラウド基盤の設計、データ分析基盤の運用、AI検索のPoCを担当しました。</p>
+  <p>Webサービスの開発でテックリードをしています。AIエージェントのPoCにも携わっています。これまでに、SaaSのクラウド基盤の設計、データ分析基盤の運用、AI検索のPoCを担当しました。</p>
   <p><a href="README.en.md">English</a> · <a href="https://yodev21.github.io/yodev21/">プロフィールサイト</a></p>
 </div>
 
@@ -18,9 +18,9 @@
 <h2 id="selected-work">主な実績</h2>
 
 <div class="selected-work-list">
-  <h3>AIエージェントとWebサービスの開発</h3>
+  <h3>WebサービスとAIエージェントの開発</h3>
   <p><strong>Tech Lead · AWS / Azure / Google Cloud / Terraform / Python / Go / Next.js</strong></p>
-  <p>AIエージェントのPoCとWebサービスの立ち上げを担当。要件の整理、設計、実装を行い、Webサービスでは運用体制もつくっています。</p>
+  <p>Webサービスの立ち上げで、要件の整理、設計、実装、運用体制づくりを担当。AIエージェントのPoCでは、設計と実装に携わっています。</p>
   <h3>小説・朗読投稿サービスのリアーキテクチャ</h3>
   <p><strong>個人開発 · Go / Next.js / Google Cloud / Terraform</strong></p>
   <p>Railsのサービス（最大で月間約14,000PV）をGoとNext.jsで作り直し、Google Cloudへ移行。AIエージェントを使い、約1ヶ月で移行しました。</p>
