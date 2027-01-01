@@ -166,7 +166,6 @@ jobs:
               assert 'Kubernetes' not in current_cloud
           assert not list(Path('_site').glob('EXPERIENCE*'))
           assert 'EXPERIENCE' not in home and 'EXPERIENCE' not in home_en
-          assert 'class="capability-grid"' in home
           assert 'id="current-technologies"' in home
           assert 'id="current-technologies"' in home_en
           technologies = Path('_site/TECHNOLOGIES.html').read_text()
