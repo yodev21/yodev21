@@ -17,3 +17,9 @@
 | **デザイン** | Figma / UI設計 / プロトタイピング |
 | **コンテナ** | Docker / Kubernetes |
 
+## 資格
+
+- Registered Product Owner — Scrum Inc.（2026）
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Developer – Associate
+- JDLA Deep Learning for GENERAL
