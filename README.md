@@ -1,6 +1,6 @@
 <div class="github-profile-intro">
   <h1>田中遥介 — Tech Lead</h1>
-  <p>要求整理からクラウド設計・アプリ開発・本番運用までをつなぎ、曖昧な要求を動く仕組みに変えるテックリードです。</p>
+  <p>要求整理から設計、開発、運用までを担うテックリードです。規模やコスト、実際の使われ方を見て、構成と進め方を選び直します。</p>
   <p><a href="README.en.md">English</a> · <a href="https://yodev21.github.io/yodev21/">プロフィールサイト</a></p>
 </div>
 

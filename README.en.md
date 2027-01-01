@@ -1,6 +1,6 @@
 <div class="github-profile-intro">
   <h1>Yosuke Tanaka — Tech Lead</h1>
-  <p>I turn ambiguous requirements into working systems, connecting discovery, cloud architecture, application delivery, and production operations.</p>
+  <p>I am a tech lead working from requirements through design, development, and operations. I revisit the architecture and the way we work as scale, cost, and real usage change.</p>
   <p><a href="README.md">日本語</a> · <a href="https://yodev21.github.io/yodev21/README.en.html">Profile website</a></p>
 </div>
 
